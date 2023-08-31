@@ -1,5 +1,9 @@
 Welcome to the Time-Series-Analysis-in-Finance wiki!
 
+# Intro
+
+# Main techniques
+
 ## ARIMA
 
 * R code:
@@ -19,3 +23,9 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 
 * R code:
 * Python code:
+
+# Libraries
+
+# References
+
+# Appendix
