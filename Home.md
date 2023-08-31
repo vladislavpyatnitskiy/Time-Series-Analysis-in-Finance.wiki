@@ -9,9 +9,11 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 * R code:
 * Python code:
 
-## GARCH
+## Volatility models
 
 ### ARCH
+
+### GARCH
 
 ### E-GARCH
 
