@@ -11,6 +11,10 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 
 ## GARCH
 
+### ARCH
+
+### E-GARCH
+
 * R code:
 * Python code:
 
