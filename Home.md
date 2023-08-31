@@ -4,7 +4,13 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 
 # Main techniques
 
-## ARIMA
+## Autoregression models
+
+### AR
+
+### ARMA
+
+### ARIMA
 
 * R code:
 * Python code:
