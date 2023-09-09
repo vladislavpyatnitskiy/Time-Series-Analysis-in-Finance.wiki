@@ -1,10 +1,10 @@
 Welcome to the Time-Series-Analysis-in-Finance wiki!
 
-# Intro
+# 1. Intro
 
-# Main techniques
+# 2. Main techniques
 
-## Tests
+## 2.1 Tests
 
 ### Autocorrelation
 
@@ -12,7 +12,7 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 
 • Breusch-Godfrey 
 
-## Autoregression models
+## 2.2 Autoregression models
 
 ### AR
 
@@ -23,7 +23,7 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 * R code:
 * Python code:
 
-## Volatility models
+## 2.3 Volatility models
 
 ### ARCH
 
@@ -34,18 +34,18 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 * R code:
 * Python code:
 
-## Co-Integration
+## 2.4 Co-Integration
 
 * R code:
 * Python code:
 
-## Vector Autoregression (VAR)
+## 2.5 Vector Autoregression (VAR)
 
 * R code:
 * Python code:
 
-# Libraries
+# 3. Libraries
 
-# References
+# 4. References
 
-# Appendix
+# 5. Appendix
