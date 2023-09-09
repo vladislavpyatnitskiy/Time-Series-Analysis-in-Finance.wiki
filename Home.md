@@ -4,6 +4,14 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 
 # Main techniques
 
+## Tests
+
+### Autocorrelation
+
+• Durbin-Watson
+
+• Breusch-Godfrey 
+
 ## Autoregression models
 
 ### AR
