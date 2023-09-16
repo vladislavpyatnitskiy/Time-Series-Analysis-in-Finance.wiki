@@ -4,6 +4,8 @@ Welcome to the Time-Series-Analysis-in-Finance wiki!
 
 # 2. Main techniques
 
+### Decomposition
+
 ## 2.1 Tests
 
 ### Autocorrelation
